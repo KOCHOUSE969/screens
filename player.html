@@ -119,8 +119,13 @@
     var phrases = s.ticker || [];
     if (tickerAnim) tickerAnim.cancel();
     track.innerHTML = "";
-    if (!phrases.length) { document.getElementById("ticker").style.display = "none"; return; }
+    if (!phrases.length) {
+      document.getElementById("ticker").style.display = "none";
+      slidesEl.style.bottom = "0";
+      return;
+    }
     document.getElementById("ticker").style.display = "";
+    slidesEl.style.bottom = "";
     var html = "";
     phrases.forEach(function (p) { html += '<span>' + p.replace(/</g, "&lt;") + '</span><span class="dot">&#9679;</span>'; });
     // repeat enough to cover twice the width for a seamless loop
