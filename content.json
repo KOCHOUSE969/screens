@@ -1,0 +1,16 @@
+{
+  "slideSeconds": 7,
+  "tickerSpeed": 90,
+  "screens": {
+    "1": { "title": "Clean & Restore", "photos": [], "ticker": ["We do clean & restore", "We teach how to clean & restore", "We supply cleaning & restoration products"] },
+    "2": { "title": "Clean & Restore", "photos": [], "ticker": ["We do clean & restore", "We teach how to clean & restore", "We supply cleaning & restoration products"] },
+    "3": { "title": "Clean & Restore", "photos": [], "ticker": ["We do clean & restore", "We teach how to clean & restore", "We supply cleaning & restoration products"] },
+    "4": { "title": "Clean & Restore", "photos": [], "ticker": ["We do clean & restore", "We teach how to clean & restore", "We supply cleaning & restoration products"] },
+    "5": { "title": "Protect · 9H", "rotate": 90, "photos": [], "ticker": ["We do protect", "We teach how to protect", "We supply protection products"] },
+    "6": { "title": "Protect · Strong", "rotate": 90, "photos": [], "ticker": ["We do protect", "We teach how to protect", "We supply protection products"] },
+    "7": { "title": "Protect · Film", "rotate": 90, "photos": [], "ticker": ["We do protect", "We teach how to protect", "We supply protection products"] },
+    "8": { "title": "Maintain", "photos": [], "ticker": ["We do maintain", "We teach how to maintain", "We supply maintenance products"] },
+    "9": { "title": "Maintain", "photos": [], "ticker": ["We do maintain", "We teach how to maintain", "We supply maintenance products"] },
+    "*": { "title": "The House of Experts", "photos": [], "ticker": ["KOCH Experts", "The House of Experts"] }
+  }
+}
