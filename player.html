@@ -155,6 +155,18 @@
       .catch(function () { if (first && !config) apply(DEMO); });
   }
 
+  function goFull() {
+    var el = document.documentElement;
+    var isFull = document.fullscreenElement || document.webkitFullscreenElement;
+    if (isFull) return;
+    var fn = el.requestFullscreen || el.webkitRequestFullscreen || el.webkitRequestFullScreen || el.msRequestFullscreen;
+    if (fn) { try { var p = fn.call(el); if (p && p.catch) p.catch(function(){}); } catch (e) {} }
+  }
+  document.addEventListener("click", goFull);
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Enter" || e.keyCode === 13) goFull();
+  });
+
   load(true);
   setInterval(load, 5 * 60 * 1000);                 // check for new content every 5 minutes
   setInterval(function () {                          // full refresh once a night at 3 am
