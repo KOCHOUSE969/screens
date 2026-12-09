@@ -1,16 +1,70 @@
 {
-  "slideSeconds": 7,
-  "tickerSpeed": 90,
-  "screens": {
-    "1": { "title": "Clean & Restore", "photos": [], "ticker": [] },
-    "2": { "title": "Clean & Restore", "photos": [], "ticker": ["We do clean & restore", "We teach how to clean & restore", "We supply cleaning & restoration products"] },
-    "3": { "title": "Clean & Restore", "photos": [], "ticker": [] },
-    "4": { "title": "Clean & Restore", "photos": [], "ticker": [] },
-    "5": { "title": "Protect", "photos": [], "ticker": [] },
-    "6": { "title": "Protect", "photos": [], "ticker": ["We do protection", "We teach how to protect", "We supply protection products"] },
-    "7": { "title": "Protect", "photos": [], "ticker": [] },
-    "8": { "title": "Maintain", "photos": [], "ticker": ["We do maintenance", "We teach how to maintain", "We supply maintenance products"] },
-    "9": { "title": "Maintain", "photos": [], "ticker": [] },
-    "*": { "title": "The House of Experts", "photos": [], "ticker": [] }
+ "slideSeconds": 7,
+ "tickerSpeed": 90,
+ "screens": {
+  "1": {
+   "title": "Clean & Restore",
+   "photos": [],
+   "ticker": []
+  },
+  "2": {
+   "title": "Clean & Restore",
+   "photos": [],
+   "ticker": [
+    "We do clean & restore",
+    "We teach how to clean & restore",
+    "We supply cleaning & restoration products"
+   ]
+  },
+  "3": {
+   "title": "Clean & Restore",
+   "photos": [],
+   "ticker": []
+  },
+  "4": {
+   "title": "Clean & Restore",
+   "photos": [],
+   "ticker": []
+  },
+  "5": {
+   "title": "Protect",
+   "photos": [],
+   "ticker": []
+  },
+  "6": {
+   "title": "Protect",
+   "photos": [],
+   "ticker": [
+    "We do protection",
+    "We teach how to protect",
+    "We supply protection products"
+   ]
+  },
+  "7": {
+   "title": "Protect",
+   "photos": [],
+   "ticker": []
+  },
+  "8": {
+   "title": "Maintain",
+   "photos": [],
+   "ticker": [
+    "We do maintenance",
+    "We teach how to maintain",
+    "We supply maintenance products"
+   ]
+  },
+  "9": {
+   "title": "Maintain",
+   "photos": [
+    "screen9-logos.jpg"
+   ],
+   "ticker": []
+  },
+  "*": {
+   "title": "The House of Experts",
+   "photos": [],
+   "ticker": []
   }
+ }
 }
